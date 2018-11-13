@@ -314,4 +314,6 @@ footer{
 - [x] Branques 4/4
 - [ ] Issues 3/4
 
-* Nota > No estan totes les imatges, ja que tambè e realitzat mès branques perquè al principi no em funcionava el codi inici, i vaig buscar un altre exemple de calculadora per internet.
+* Nota > No estan totes les imatges, ja que tambè e realitzat mès branques perquè al principi no em funcionava el codi inici, i vaig buscar un altre exemple de calculadora per internet
+
+Wiki realitzada per :+1: [Mario Casanova](https://github.com/mariocasanova/CalculadoraMario) :+1:
