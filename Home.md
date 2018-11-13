@@ -306,7 +306,12 @@ footer{
 ![alt text](https://github.com/mariocasanova/CalculadoraMario/blob/master/images/Selecci%C3%B3n_001.png)
 
 #### En aquest moment ja tens la calculadora llesta amb
-* Un `index.html' amb tots els enllaços i la vista
+* Un `index.html` amb tots els enllaços i la vista
 * Un `estil.css`que pinta la vista amb mes bona cara
 * Un `script.js`que controla tota la llogica 
 
+- [x] Commits 20/20
+- [x] Branques 4/4
+- [ ] Issues 3/4
+
+* Nota > No estan totes les imatges, ja que tambè e realitzat mès branques perquè al principi no em funcionava el codi inici, i vaig buscar un altre exemple de calculadora per internet.
